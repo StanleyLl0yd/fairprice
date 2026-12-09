@@ -2,6 +2,8 @@
 
 Small offline Android utility to compare real unit prices from Russian shelf labels and packaging photographs.
 
+[Official project page](https://stanleyll0yd.github.io/en/apps/fairprice/)
+
 **Status: Stage 0 - Android OCR feasibility / NOT RELEASE READY.** No publication is authorized.
 
 - Package: `com.sl.fairprice`; Kotlin / Compose Material 3 / Android API 26+.
